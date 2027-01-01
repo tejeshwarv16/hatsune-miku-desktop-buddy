@@ -1,0 +1,22 @@
+{
+  "name": "miku-desktop",
+  "private": true,
+  "version": "0.8.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5181 --strictPort",
+    "build": "vite build",
+    "test": "node --test",
+    "app": "tauri dev",
+    "installer": "tauri build"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.4.0",
+    "@pixiv/three-vrm": "^3.7.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1",
+    "vite": "^8.4.6"
+  }
+}

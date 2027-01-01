@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Miku</title>
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<div id="bubble" role="status" aria-live="polite" hidden></div>
+<div id="ask" role="alertdialog" aria-labelledby="question" aria-describedby="detail" hidden>
+  <p id="question"></p>
+  <div id="detail"></div>
+  <div class="row">
+    <button type="button" id="no" class="quiet">No</button>
+    <button type="button" id="yes">Yes, go ahead</button>
+  </div>
+</div>
+<form id="bar" hidden>
+  <input id="say" aria-label="Message" placeholder="Say something…" autocomplete="off" maxlength="2000">
+  <button id="mic" type="button" aria-label="Call" aria-pressed="false" title="Start or end a call (Ctrl+Alt+M)"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4"/></svg></button>
+  <button id="gear" type="button" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></button>
+</form>
+<form id="setup" hidden>
+  <label for="brain">Miku thinks with</label>
+  <select id="brain">
+    <option value="antigravity">Antigravity (your Google plan)</option>
+    <option value="gemini">Gemini API key</option>
+    <option value="other">Another AI service</option>
+    <option value="local">Ollama on this PC</option>
+  </select>
+  <div data-for="antigravity">
+    <p id="agy" role="status"></p>
+    <p class="note">Runs Google's own Antigravity program with your sign-in and plan limits. In a call it gets recordings of your voice, so she hears how you feel; this PC's copies are deleted after each answer. Google may use and review these chats unless you opt out in Antigravity. She gets no access to your files.</p>
+    <button type="button" id="agysetup" class="quiet">Install or sign in</button>
+  </div>
+  <div data-for="gemini">
+    <label for="gkey">API key</label>
+    <input id="gkey" type="password" autocomplete="off" spellcheck="false">
+    <p class="note">With a free key, Google may use what you say to improve its products; with a paid key it doesn't.</p>
+    <button type="button" id="getkey" class="quiet">Get a key</button>
+  </div>
+  <div data-for="other">
+    <label for="ourl">Address</label>
+    <input id="ourl" spellcheck="false" placeholder="https://openrouter.ai/api/v1">
+    <label for="omodel">Model</label>
+    <input id="omodel" spellcheck="false">
+    <label for="okey">API key, if it needs one</label>
+    <input id="okey" type="password" autocomplete="off" spellcheck="false">
+  </div>
+  <div data-for="local">
+    <label for="lmodel">Model</label>
+    <input id="lmodel" spellcheck="false">
+    <p class="note">Private and free, but slower and less clever.</p>
+  </div>
+  <label for="nudge">When you work too long, she comes over after</label>
+  <select id="nudge">
+    <option value="30">30 minutes</option>
+    <option value="45">45 minutes</option>
+    <option value="60">1 hour</option>
+    <option value="90">1½ hours</option>
+    <option value="0">Never</option>
+  </select>
+  <label class="check"><input id="savage" type="checkbox"> Savage mode: roasts and taunts without mercy</label>
+  <label for="watch">She can see</label>
+  <select id="watch">
+    <option value="titles">Which window I use, and a picture when I ask</option>
+    <option value="screen">Pictures of my window for her remarks too</option>
+    <option value="nothing">Nothing</option>
+  </select>
+  <label for="remarks">She remarks on what I do</label>
+  <select id="remarks">
+    <option value="3">Often (3 minutes)</option>
+    <option value="6">Now and then (6 minutes)</option>
+    <option value="15">Rarely (15 minutes)</option>
+    <option value="0">Never</option>
+  </select>
+  <p class="note">What she sees goes to the brain you picked. She looks away from private windows, passwords and banking, as far as she can tell from the title.</p>
+  <p class="note">She remembers: every chat is saved as plain text on this PC, and what fits is given to the brain you picked. <button type="button" id="memory" class="link">Open her memory</button></p>
+  <p id="problem" role="alert"></p>
+  <div class="row">
+    <button type="button" id="close" class="quiet">Close</button>
+    <button type="submit">Save</button>
+  </div>
+</form>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

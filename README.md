@@ -65,8 +65,13 @@ so and is kind when you are down.
 
 ## Install
 
-There is no download yet: [build it](#build), then run the installer in
-`src-tauri/target/release/bundle/nsis`. Then pick a brain in her settings:
+Download the installer from the
+[latest release](https://github.com/tejeshwarv16/hatsune-miku-desktop-buddy/releases/latest) and
+run it. You need 64-bit Windows; she is made for and tested on Windows 11. The installer isn't
+signed, so Windows may warn that it doesn't know the publisher: choose "More info", then "Run
+anyway", or [build it yourself](#build). To remove her, use Windows' installed apps.
+
+Click her, open the settings and pick a brain:
 
 | Brain | Needs | Hears your voice | Web answers |
 |---|---|---|---|

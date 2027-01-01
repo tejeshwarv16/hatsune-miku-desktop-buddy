@@ -703,7 +703,7 @@ $('no').addEventListener('click', () => answerAsk?.(false));
 /** What is asked before a deed; nothing for the harmless ones. `wary`: her words may come from a web page or a picture. */
 function question(verb, about, app, wary) {
   const where = app || 'that window';
-  if (verb === 'type') return [`May I type this into ${where}?`, about];
+  if (verb === 'type') return [`May I type this into ${where}?`, about.replaceAll('\\n', '\n')];
   if (verb === 'press') return [`May I press “${about}” in ${where}?`, ''];
   if (verb === 'keys') return [`May I use “${about}” in ${where}?`, ''];
   const words = { website: 'open the website', open: 'open', file: 'open your file', search: 'search for', youtube: 'search YouTube for', play: 'play' };

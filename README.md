@@ -3,10 +3,10 @@
 A 3D companion for Windows who lives on your desktop. She sits on your windows, talks with you,
 remembers what you tell her, dances, teases you and does small things on your PC when you ask.
 
-![Some of her moves, shown with the sample avatar](docs/moves.png)
+![Miku sits on a window and talks, asks before she types into it, and holds up her hand for a high five](docs/buddy.png)
 
-The picture shows the free sample avatar that comes with the app. Add your own VRM model to change
-how she looks.
+The pictures show her with a Miku model by rurune. Its terms don't allow passing it on, so the app
+comes with a free sample avatar instead: [add a model of your own](#make-her-yours).
 
 ## What she does
 
@@ -20,10 +20,14 @@ click her.
 Every reply comes with a mood that sets her face, her voice and how she holds herself: over 30 of
 them, from laughing and shy to furious, scolding and crying.
 
+![Twelve of her faces](docs/faces.png)
+
 **Moves.** About 40 gestures and dances, which she picks while she talks. Ask for one ("do the
 floss") or use "Do this" in the tray menu. Ask for a **high five** and slap her hand with the
 mouse. Left alone she does small things by herself, strolls about and yawns at night. With
 Windows' animation effects off she only moves when asked.
+
+![Dances and gestures: disco, floss, twist, robot, victory jump, hug, scolding, facepalm, yawn and more](docs/moves.png)
 
 **Sits on your windows.** She sits on top of the window you use, rides along when it moves and
 hops over when you change windows. Without room above it, as when it is maximised, she sits on the
@@ -130,6 +134,8 @@ Needs Node, Rust with the Visual Studio C++ tools, and WebView2 (part of Windows
 - This is a non-commercial fan work. Hatsune Miku is (c) Crypton Future Media, INC.
   www.piapro.net, used in `personas/miku.json` under the
   [Piapro Character License](https://piapro.jp/license/pcl/summary). The voice is not Miku's.
+- The Miku model in the pictures is "rurune式初音ミク" by [rurune](https://rurunerune.booth.pm). It is
+  not part of this repository.
 - `public/avatar.vrm` is pixiv's VRM1_Constraint_Twist_Sample, (c) 2022 pixiv Inc.
   (https://vrm.dev/licenses/1.0/).
 - Inspired by [Open-LLM-VTuber](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) and
